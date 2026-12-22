@@ -32,6 +32,8 @@ A heartfelt thank you to **Girish Sir** for your invaluable guidance, continuous
 ---
 
 ## 📌 Project Overview
+## video link
+https://1drv.ms/v/c/068b5327b132adff/IQDPWXjFXZf7Qqi4GDnUyPt-ARRFfHVCP8ppYvUlaul9VEw?e=ne7QyD
 
 Welcome to the **HDFC Bank – Executive Banking Analytics Dashboard** — a 3-page interactive Business Intelligence solution built in **Power BI** to monitor **Deposits vs Targets**, **Loan Portfolio Health**, and **Branch Performance** across India.
 
